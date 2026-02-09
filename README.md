@@ -1,6 +1,6 @@
 # Qwen 3 TTS - Text to Speech Web Interface
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wampiredev-2/Qwen-3-TTSi/blob/main/colab_qwen_tts.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/wampiredev-2/Qwen-3-TTS/blob/main/colab_qwen_tts.ipynb)
 
 A user-friendly web interface for **Qwen 3 TTS** (Text-to-Speech) using Gradio. Generate natural-sounding speech in multiple languages with customizable voices and styles.
 
@@ -33,8 +33,8 @@ Click the badge above to run in Google Colab with free GPU access! The notebook 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/wampiredev-2/Qwen-3-TTSi.git
-   cd Qwen-3-TTSi
+   git clone https://github.com/wampiredev-2/Qwen-3-TTS.git
+   cd Qwen-3-TTS
    ```
 
 2. **Create virtual environment and install dependencies**
